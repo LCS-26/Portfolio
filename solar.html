@@ -6,19 +6,26 @@
   <title>17 kWp Residential Solar With Battery & Backup – Lucas Carrasco</title>
   <link rel="icon" href="assets/img/favicon.png" type="image/png">
   <meta name="description" content="Design and deployment of a 17 kWp residential solar system with lithium battery storage, Victron ESS and automatic backup.">
+  <meta property="og:title" content="17 kWp Residential Solar With Battery &amp; Backup – Lucas Carrasco">
+  <meta property="og:description" content="Design and deployment of a 17 kWp residential solar system with lithium battery storage, Victron ESS and automatic backup.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lcs-26.github.io/Portfolio/solar.html">
+  <meta property="og:image" content="https://lcs-26.github.io/Portfolio/assets/img/preview.png">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 <header class="site-header">
   <div class="container nav">
-    <a class="logo" href="index.html">LC</a>
+    <a class="logo" href="index.html" aria-label="Lucas Carrasco, home">LC</a>
     <nav class="menu" id="menu">
-      <a href="index.html#experience">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
       <a href="about.html">About</a>
       <a href="cv.html">CV</a>
+      <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a>
       <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a>
     </nav>
-    <button class="menu-toggle" aria-controls="menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">☰</button>
   </div>
 </header>
 
@@ -26,6 +33,20 @@
     <a class="breadcrumb" href="index.html">← All projects</a>
     <h1>17 kWp Residential Solar With Battery &amp; Backup</h1>
     <p class="muted">2025–26 • Energy systems, PV design, Victron ESS, Storage</p>
+
+    
+  <section class="case-overview" aria-labelledby="case-overview-title">
+    <div class="case-overview-copy">
+      <h2 id="case-overview-title">At a glance</h2>
+      <dl class="case-summary">
+        <div><dt>Challenge</dt><dd>High electricity demand and frequent outages called for a resilient, cost-conscious energy system.</dd></div>
+        <div><dt>My contribution</dt><dd>I modelled expected generation and demand, sized the PV and storage system, and used real operating data to refine battery capacity.</dd></div>
+        <div><dt>Outcome</dt><dd>The system covered 65.1% of measured annual consumption from solar and storage in its first 12 months. Storage increased from 28.8 to 43.2 kWh in January 2026.</dd></div>
+      </dl>
+      
+    </div>
+    <div class="metric-grid" aria-label="Project highlights"><div class="metric"><strong>17 kWp</strong><span>PV capacity</span></div><div class="metric"><strong>43.2 kWh</strong><span>expanded storage</span></div><div class="metric"><strong>65.1%</strong><span>first-year coverage</span></div><div class="metric"><strong>12 mo.</strong><span>operating data</span></div></div>
+  </section>
 
     <div class="grid two">
       <!-- MAIN COLUMN -->
@@ -116,7 +137,7 @@
 
         <!-- FOTO 1: después de Solar Plant Design -->
         <figure class="project-hero">
-          <img src="assets/img/solar/roof.jpeg" alt="Panel Diagram">
+          <img loading="lazy" decoding="async" src="assets/img/solar/roof.jpeg" alt="Panel Diagram">
           <figcaption class="muted">
             Diagram of the panel array in the rooftop
           </figcaption>
@@ -136,7 +157,7 @@
 
         <!-- FOTO 2: después de AC Conversion -->
         <figure class="project-hero">
-          <img src="assets/img/solar/diagram.png" alt="Wiring Diagram">
+          <img loading="lazy" decoding="async" src="assets/img/solar/diagram.png" alt="Wiring Diagram">
           <figcaption class="muted">
             AC & DC wiring diagram of the equipment
           </figcaption>
@@ -193,28 +214,28 @@
         <h3>Installation Gallery</h3>
         <div class="installation-gallery">
             <figure>
-            <img src="assets/img/solar/solar1.jpeg"
+            <img loading="lazy" decoding="async" src="assets/img/solar/solar1.jpeg"
                 alt="West Solar Panels"
                 class="zoomable">
             <figcaption class="muted">Roof-mounted PV array across West slope</figcaption>
             </figure>
 
             <figure>
-            <img src="assets/img/solar/solar2.jpeg"
+            <img loading="lazy" decoding="async" src="assets/img/solar/solar2.jpeg"
                 alt="South Solar panels"
                 class="zoomable">
             <figcaption class="muted">Roof-mounted PV array across South slope</figcaption>
             </figure>
 
             <figure>
-            <img src="assets/img/solar/install.jpeg"
+            <img loading="lazy" decoding="async" src="assets/img/solar/install.jpeg"
                 alt="Inverter and MPPT"
                 class="zoomable">
             <figcaption class="muted">Inverter & MPPT connected to the 48 V DC bus</figcaption>
             </figure>
 
             <figure>
-            <img src="assets/img/solar/batt.jpeg"
+            <img loading="lazy" decoding="async" src="assets/img/solar/batt.jpeg"
                 alt="Pylontech US5000 battery bank"
                 class="zoomable">
             <figcaption class="muted">Pylontech US5000 battery bank connected to the 48 V DC bus</figcaption>
@@ -226,19 +247,18 @@
         <p>
           Over the first 12 months of operation (September 2025 – August 2026, with the battery bank at
           28.8 kWh until January 2026 and 43.2 kWh afterwards), the system covered
-          <strong>65.1% of total consumption</strong> from solar and battery combined. Of
-          <strong>20,608 kWh</strong> consumed, <strong>15,246 kWh</strong> came from solar
-          production and only <strong>7,195 kWh</strong> from the grid. Export to the grid was
-          negligible at <strong>133 kWh</strong> — under 1% of solar production — consistent with
-          the system's zero-export design; that residual reflects the practical limits of a
-          real-time balancing control loop, not intentional feed-in.
+          <strong>65.1% of total consumption</strong> from solar and battery combined, calculated as
+          (20,608 − 7,195) / 20,608. Total AC consumption was <strong>20,608 kWh</strong>, grid
+          import was <strong>7,195 kWh</strong>, and the difference, <strong>13,413 kWh</strong>,
+          represents consumption not supplied by the grid. Separately, measured DC PV production was
+          <strong>15,246 kWh</strong>. Grid export was <strong>133 kWh</strong>, consistent with
+          the zero-export configuration and the practical limits of the balancing control loop.
         </p>
         <p class="muted">
-          Note: these four figures don't sum exactly — solar production is metered in DC by the
-          MPPT controller, upstream of the Multiplus inverter's DC–AC conversion losses, while
-          consumption, import and export are all metered downstream in AC. The resulting gap
-          (≈1,700 kWh, 7.6% of total input) is consistent with inverter conversion losses and the
-          difference in measurement points, not a data error.
+          Measurement note: PV production is measured on the DC side, while consumption, import and export
+          are measured on the AC side. The approximately 1,700 kWh difference in the energy balance can
+          reflect conversion and storage losses and differences in measurement points; it is not the measured
+          consumption supplied directly from PV, nor an isolated estimate of inverter losses.
         </p>
         <p>
           Coverage varies sharply with season. Winter months (November–February), driven by the
@@ -252,7 +272,7 @@
         </p>
 
         <figure class="project-hero">
-          <img src="assets/img/solar/results-12mo.png" alt="12-month solar, consumption and battery SoC data">
+          <img loading="lazy" decoding="async" src="assets/img/solar/results-12mo.png" alt="12-month solar, consumption and battery SoC data">
           <figcaption class="muted">
             Monthly consumption, solar production and battery state of charge, September 2025 – August 2026
           </figcaption>
@@ -295,11 +315,12 @@
 
   <footer class="site-footer">
     <div class="container">
-      <p>© <span id="year"></span> Lucas Carrasco</p>
+      <p>© <span id="year"></span> Lucas Carrasco · <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a> · <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a></p>
     </div>
   </footer>
-    <div id="lightbox-modal">
-        <img src="" alt="">
+    <div id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+      <button type="button" class="lightbox-close" aria-label="Close image preview">×</button>
+      <img alt="">
     </div>
   <script src="assets/js/main.js" defer></script>
 </body>

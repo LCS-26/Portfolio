@@ -6,29 +6,50 @@
   <title>Hospitality Network Expansion – Lucas Carrasco</title>
   <link rel="icon" href="assets/img/favicon.png" type="image/png">
   <meta name="description" content="Design and deployment of a UniFi-based network expansion for a multi-unit hospitality building with WiFi 7 and 10G backbone.">
+  <meta property="og:title" content="Hospitality Network Expansion – Lucas Carrasco">
+  <meta property="og:description" content="Design and deployment of a UniFi-based network expansion for a multi-unit hospitality building with WiFi 7 and 10G backbone.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lcs-26.github.io/Portfolio/network.html">
+  <meta property="og:image" content="https://lcs-26.github.io/Portfolio/assets/img/preview.png">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="logo" href="index.html">LC</a>
+    <a class="logo" href="index.html" aria-label="Lucas Carrasco, home">LC</a>
     <nav class="menu" id="menu">
-      <a href="index.html#experience">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
       <a href="about.html">About</a>
       <a href="cv.html">CV</a>
+      <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a>
       <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a>
     </nav>
-    <button class="menu-toggle" aria-controls="menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">☰</button>
   </div>
 </header>
 
 <main class="container section">
 
-  <a class="breadcrumb" href="inmoadrada.html">← Inmoadrada: Systems &amp; Network Ownership</a>
+  <a class="breadcrumb" href="inmoadrada.html">← Inmoadrada: Business Expansion &amp; Technology Transformation</a>
 
   <h1>Network Expansion for Multi-Unit Building</h1>
   <p class="muted">2024 • Enterprise WiFi, UniFi, Structured Cabling, Hospitality</p>
+
+
+  <section class="case-overview" aria-labelledby="case-overview-title">
+    <div class="case-overview-copy">
+      <h2 id="case-overview-title">At a glance</h2>
+      <dl class="case-summary">
+        <div><dt>Challenge</dt><dd>A new mixed-use building required reliable guest connectivity, separation from business systems and capacity for future services.</dd></div>
+        <div><dt>My contribution</dt><dd>Translated business and physical requirements into the network design and deployment, extending the managed UniFi network I had built at the previous office in 2022.</dd></div>
+        <div><dt>Outcome</dt><dd>A six-unit hospitality complex and office with a resilient 10 Gbps backbone, segmented networks, centralised management and Wi-Fi across the building.</dd></div>
+      </dl>
+      <a class="case-link" href="inmoadrada.html">Business transformation case study →</a>
+    </div>
+    <div class="metric-grid" aria-label="Project highlights"><div class="metric"><strong>6</strong><span>rental units</span></div><div class="metric"><strong>42</strong><span>guest places</span></div><div class="metric"><strong>10 Gbps</strong><span>backbone</span></div><div class="metric"><strong>8</strong><span>Wi-Fi 7 access points</span></div></div>
+  </section>
 
   <div class="grid two">
     <section>
@@ -46,9 +67,9 @@
         rentals.
       </p>
       <p>
-        The network architecture and implementation were designed and executed by me as part of the infrastructure
-        upgrade required for this expansion. The existing office network was based on an ISP router and an unmanaged
-        switch, with no segmentation, no central management and limited room for growth.
+        I designed and implemented the new network as part of the infrastructure upgrade required for the business
+        expansion. In 2022 I had built a centrally managed UniFi network at the previous office, replacing an
+        unmanaged setup. The 2024 project extended and reconfigured that architecture for the new location.
       </p>
       <p>
         Following the acquisition of an entire residential building to host six independent rental units plus the
@@ -60,7 +81,7 @@
       <h2>Motivation</h2>
       <p>
         The company transitioned from operating a single office to managing multiple short-term rental units in the
-        same building. This change introduced requirements that the original ad-hoc office network could not meet:
+        same building. This change introduced requirements that the previous office-only network was not dimensioned to meet:
       </p>
       <ul>
         <li>Independent and reliable connectivity for each apartment.</li>
@@ -69,9 +90,8 @@
         <li>Capacity for future services such as IP cameras and additional IoT devices.</li>
       </ul>
       <p>
-        At the starting point, the network consisted of an ISP-provided WiFi router and an unmanaged switch feeding
-        a set of data lines to office workstations. The goal of the project was to replace this with a structured,
-        manageable and scalable network comparable to a small enterprise or hospitality deployment.
+        The goal was to evolve the centrally managed office platform into a structured, scalable network for a
+        mixed office and hospitality deployment, retaining a manageable technology ecosystem.
       </p>
 
       <h2>Requirements</h2>
@@ -143,7 +163,7 @@
       </p>
 
       <figure>
-      <img src="assets/img/network/Diagram.png"
+      <img loading="lazy" decoding="async" src="assets/img/network/Diagram.png"
           alt="Structured cabling and network topology for the building"
           class="zoomable">
       <figcaption class="muted">Structured cabling and network topology for the building</figcaption>
@@ -192,21 +212,21 @@
       <div class="installation-gallery">
 
           <figure>
-          <img src="assets/img/network/Floor1.png"
+          <img loading="lazy" decoding="async" src="assets/img/network/Floor1.png"
               alt="First floor RF planning for the two apartments"
               class="zoomable">
           <figcaption class="muted">First floor RF planning for the two apartments</figcaption>
           </figure>
 
           <figure>
-          <img src="assets/img/network/Floor2.png"
+          <img loading="lazy" decoding="async" src="assets/img/network/Floor2.png"
               alt="Second floor RF planning for the top apartments"
               class="zoomable">
           <figcaption class="muted">Second floor RF planning for the top apartments</figcaption>
           </figure>
 
           <figure>
-          <img src="assets/img/network/Floor0.png"
+          <img loading="lazy" decoding="async" src="assets/img/network/Floor0.png"
               alt="Ground floor RF planning (office, commercial units and courtyard)"
               class="zoomable">
           <figcaption class="muted">Ground floor RF planning (office, commercial units and courtyard)</figcaption>
@@ -249,7 +269,7 @@
       </p>
       <p>
         Network segmentation was implemented using VLANs and corresponding SSIDs for guest and office networks.
-        The final cutover from the legacy ISP router to the UDM Pro was performed in a controlled window to
+        The final cutover to the UDM Pro at the new location was performed in a controlled window to
         minimise disruption to day-to-day office operations.
       </p>
 
@@ -258,28 +278,28 @@
         <h3>Installation Gallery</h3>
         <div class="installation-gallery">
             <figure>
-            <img src="assets/img/network/Rack1.png"
+            <img loading="lazy" decoding="async" src="assets/img/network/Rack1.jpg"
                 alt="Main office rack with UDM Pro and UniFi Enterprise 24 PoE"
                 class="zoomable">
             <figcaption class="muted">Main office rack with UDM Pro and UniFi Enterprise 24 PoE</figcaption>
             </figure>
 
             <figure>
-            <img src="assets/img/network/Rack2.png"
+            <img loading="lazy" decoding="async" src="assets/img/network/Rack2.jpg"
                 alt="Residential distribution rack with UniFi Pro Max 24 PoE"
                 class="zoomable">
             <figcaption class="muted">Residential distribution rack with UniFi Pro Max 24 PoE</figcaption>
             </figure>
 
             <figure>
-            <img src="assets/img/network/Wifi1.jpeg"
+            <img loading="lazy" decoding="async" src="assets/img/network/Wifi1.jpeg"
                 alt="Indoor UniFi U7 Pro access point covering one unit"
                 class="zoomable">
             <figcaption class="muted">Indoor UniFi U7 Pro access point covering one unit</figcaption>
             </figure>
 
             <figure>
-            <img src="assets/img/network/Wifi2.jpeg"
+            <img loading="lazy" decoding="async" src="assets/img/network/Wifi2.jpeg"
                 alt="Indoor UniFi U7 Pro access point covering the main office"
                 class="zoomable">
             <figcaption class="muted">Indoor UniFi U7 Pro access point covering the main office</figcaption>
@@ -332,12 +352,13 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>© <span id="year"></span> Lucas Carrasco</p>
+    <p>© <span id="year"></span> Lucas Carrasco · <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a> · <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a></p>
   </div>
 </footer>
-<div id="lightbox-modal">
-    <img src="" alt="">
-</div>
+<div id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+      <button type="button" class="lightbox-close" aria-label="Close image preview">×</button>
+      <img alt="">
+    </div>
 
 <script src="assets/js/main.js" defer></script>
 

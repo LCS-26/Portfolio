@@ -6,20 +6,27 @@
   <title>NEPTUNE – IPv6 Multihoming Architecture – Lucas Carrasco</title>
   <link rel="icon" href="assets/img/favicon.png" type="image/png">
   <meta name="description" content="NEPTUNE: an implemented IPv6 multihoming framework for residential multi-ISP networks, built and validated as a final year thesis (10/10).">
+  <meta property="og:title" content="NEPTUNE – IPv6 Multihoming Architecture – Lucas Carrasco">
+  <meta property="og:description" content="NEPTUNE: an implemented IPv6 multihoming framework for residential multi-ISP networks, built and validated as a final year thesis (10/10).">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lcs-26.github.io/Portfolio/neptune.html">
+  <meta property="og:image" content="https://lcs-26.github.io/Portfolio/assets/img/preview.png">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="logo" href="index.html">LC</a>
+    <a class="logo" href="index.html" aria-label="Lucas Carrasco, home">LC</a>
     <nav class="menu" id="menu">
-      <a href="index.html#experience">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
       <a href="about.html">About</a>
       <a href="cv.html">CV</a>
+      <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a>
       <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a>
     </nav>
-    <button class="menu-toggle" aria-controls="menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">☰</button>
   </div>
 </header>
 
@@ -29,10 +36,24 @@
   <h1>NEPTUNE: IPv6 Multihoming Architecture for Multi-ISP Networks</h1>
   <p class="muted">2025–26 • Final Year Thesis (10/10) • IPv6, Multihoming, DHCPv6-PD, NPTv6, Protocol Design</p>
 
+
+  <section class="case-overview" aria-labelledby="case-overview-title">
+    <div class="case-overview-copy">
+      <h2 id="case-overview-title">At a glance</h2>
+      <dl class="case-summary">
+        <div><dt>Challenge</dt><dd>Small businesses with multiple Internet providers need reliable connectivity and can benefit from using existing capacity without complex BGP-based multihoming.</dd></div>
+        <div><dt>My contribution</dt><dd>Designed and implemented an IPv6 multihoming prototype with NPTv6, policy-based traffic steering and weighted per-flow balancing, using Python and a declarative Linux test environment.</dd></div>
+        <div><dt>Outcome</dt><dd>Automatic failover and recovery were validated across three providers in the lab. A configured 70/30 load split was measured at 72.5/27.5 over 200 flows.</dd></div>
+      </dl>
+      <a class="case-link" href="#results">See validation results →</a>
+    </div>
+    <div class="metric-grid" aria-label="Project highlights"><div class="metric"><strong>10/10</strong><span>thesis grade</span></div><div class="metric"><strong>3</strong><span>ISPs tested</span></div><div class="metric"><strong>200</strong><span>test flows</span></div><div class="metric"><strong>72.5 / 27.5</strong><span>measured split</span></div></div>
+  </section>
+
   <div class="grid two">
     <section>
 
-      <h2>Summary</h2>
+      <h2>Technical background</h2>
       <p>
         Most fixed Internet access networks still rely on IPv4, typically assigning a single public address
         to the customer router and using NAT to provide connectivity to internal hosts. While effective as
@@ -140,8 +161,8 @@
         NEPTUNE was implemented in Python over Linux network namespaces connected with veth pairs,
         with management, control and data planes kept separate. The lab topology itself is generated
         from a declarative YAML configuration, so different multihoming scenarios can be spun up
-        without touching the underlying code. The architecture combines prefix translation, traffic
-        classification and policy-driven load balancing, as illustrated in the diagram below.
+        without touching the underlying code. The validated prototype combines prefix translation, traffic
+        classification and policy-driven load balancing; the diagram illustrates the wider architecture.
       </p>
 
       <figure class="project-hero">
@@ -159,27 +180,19 @@
 
       <p>
         All outgoing traffic is routed through the NEPTUNE Virtual Interface, where flows are classified
-        based on destination capabilities, circuit health and configured policies. Translation and
-        encapsulation are handled transparently by dedicated data-plane modules.
+        based on destination capabilities, circuit health and configured policies. Prefix translation is handled in the data plane. Encapsulation is part of the wider architectural design.
       </p>
 
-      <h3>Main Scenarios</h3>
+      <h3>Validated scope and architectural extensions</h3>
       <ul>
-        <li>
-          <strong>IPv6 destinations:</strong> traffic is distributed across IPv6-capable circuits, with
-          flow stickiness preserved to maintain return-path symmetry.
-        </li>
-        <li>
-          <strong>IPv4 destinations:</strong> public IPv4 circuits are prioritised when available;
-          otherwise traffic is balanced across IPv4-capable links.
-        </li>
-        <li>
-          <strong>Failure handling:</strong> prefix translation and circuit selection adapt dynamically,
-          without requiring internal network reconfiguration.
-        </li>
+        <li><strong>Validated IPv6 scenarios:</strong> IPv6 traffic is distributed across available circuits
+          with per-flow stickiness; circuit selection and translation adapt on failure and recovery.</li>
+        <li><strong>Architectural extensions:</strong> the design also considers IPv4 destination handling and
+          IPv6 transition mechanisms. These are discussed in the thesis rather than claimed as validated
+          end-to-end features of the prototype.</li>
       </ul>
 
-      <h2>Results</h2>
+      <h2 id="results">Results</h2>
       <p>
         The implementation was validated under ICMPv6 traffic at 1000 pps, across three failure
         scenarios (F1–F3) and three recovery scenarios (R1–R3) with a primary/backup circuit
@@ -187,7 +200,7 @@
       </p>
       <ul>
         <li>
-          <strong>Failover:</strong> data-plane circuit switchover after recovery measured
+          <strong>Recovery:</strong> data-plane circuit switchover during the recovery test measured
           approximately 6 ms. This covers the switching action itself, not failure detection,
           which depends on the monitoring interval configured.
         </li>
@@ -198,14 +211,14 @@
         <li>
           <strong>Translation overhead:</strong> around 0.3 ms, incurred only on the first packet
           of a new flow while the route is installed; subsequent packets are served from the flow
-          table with no added latency.
+          table without the first-packet route-installation overhead.
         </li>
         <li>
           <strong>NPTv6 translation</strong> was validated end-to-end against packet captures.
         </li>
       </ul>
       <p>
-        A more detailed descriptive memory can be downloaded <a href="assets/docs/Anexo B-TFG.pdf" target="_blank" rel="noopener">here</a>.
+        A more detailed descriptive memory can be downloaded <a href="assets/docs/Anexo B-TFG.pdf" target="_blank" rel="noopener">in the descriptive thesis summary (PDF)</a>.
         The final thesis was completed during the 2025–26 academic year, graded 10/10.
       </p>
 
@@ -240,7 +253,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>© <span id="year"></span> Lucas Carrasco</p>
+    <p>© <span id="year"></span> Lucas Carrasco · <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a> · <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a></p>
   </div>
 </footer>
 

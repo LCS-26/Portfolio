@@ -5,110 +5,89 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>About Me – Lucas Carrasco</title>
   <link rel="icon" href="assets/img/favicon.png" type="image/png">
-  <meta name="description" content="About Lucas Carrasco – Telecommunications Engineer, incoming MSc student at UCL, networking and infrastructure.">
+  <meta name="description" content="Lucas Carrasco: ICAI telecommunications engineer, UCL MSc student, combining solution design, business analysis and project delivery.">
+  <meta property="og:title" content="About Me – Lucas Carrasco">
+  <meta property="og:description" content="Lucas Carrasco: ICAI telecommunications engineer, UCL MSc student, combining solution design, business analysis and project delivery.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lcs-26.github.io/Portfolio/about.html">
+  <meta property="og:image" content="https://lcs-26.github.io/Portfolio/assets/img/preview.png">
   <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="logo" href="index.html">LC</a>
+    <a class="logo" href="index.html" aria-label="Lucas Carrasco, home">LC</a>
     <nav class="menu" id="menu">
-      <a href="index.html#experience">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
       <a href="about.html" aria-current="page">About</a>
       <a href="cv.html">CV</a>
+      <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a>
       <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a>
     </nav>
-    <button class="menu-toggle" aria-controls="menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">☰</button>
   </div>
 </header>
 
 <main class="container section">
 
   <h1>About Me</h1>
-  <p class="muted">Telecommunications Engineer • MSc, UCL (in progress) • Networks • Infrastructure</p>
+  <p class="muted">Telecommunications Engineer (ICAI) · MSc Telecommunications, UCL (in progress) · Madrid</p>
 
   <div class="grid two">
 
     <!-- MAIN CONTENT -->
     <section>
+      <h2>What drives me</h2>
+      <p>I am a telecommunications engineer interested in the intersection of technology and business:
+        understanding complex problems, designing practical solutions and taking them from concept to implementation.
+        I graduated from ICAI (Comillas Pontifical University) with a GPA of 8.33/10 and am currently pursuing an
+        MSc in Telecommunications at UCL (September 2026 – September 2027).</p>
 
-      <h2>Summary</h2>
-      <p>
-        I am a Telecommunications Engineer, graduated from ICAI (Comillas Pontifical University),
-        with a strong interest in the design, deployment and operation of reliable network
-        infrastructures. I am currently studying an MSc in Telecommunications at UCL (September 2026 – September 2027). Growing up
-        in a rural area in Spain, I experienced first-hand how limited and unstable connectivity
-        can affect access to education and essential services. These experiences shaped my
-        motivation to understand how communication systems work in practice and how better network
-        design can reduce inequalities of opportunity.
-      </p>
+      <h2>From a personal challenge to engineering</h2>
+      <p>Growing up in rural Spain, I experienced first-hand the impact of unreliable connectivity. During the
+        COVID-19 pandemic, unstable Internet access disrupted online classes and collaborative work. I identified a
+        nearby fibre-connected site and designed a point-to-point wireless link to bring reliable connectivity to my home.
+        The same architecture was later extended to two additional properties.</p>
+      <p>That experience made engineering tangible: a technical design could solve a real problem, improve access to
+        education and make everyday life easier for the people using it.</p>
 
-      <h2>Background & Motivation</h2>
-      <p>
-        During the COVID-19 pandemic, unreliable Internet access at my home frequently
-        disrupted online classes and collaborative work. I approached this as an engineering
-        problem, identifying a nearby fibre-connected site and designing a point-to-point
-        wireless link to extend high-speed connectivity to my home.
-      </p>
-      <p>
-        This project became my first real exposure to network design in operational conditions
-        and highlighted the technical and social impact of communication infrastructure.
-      </p>
+      <h2>Connecting technology and business</h2>
+      <p>Across five summer placements (2022–2026) at Inmoadrada, a family-run real estate SME, I progressed from
+        operations and client support to involvement in a new business line. I contributed to the market study and
+        assessment of rental options for a newly acquired building, helped develop the business case for automation
+        and supported the operational launch of a six-unit, 42-guest short-term rental complex in September 2026.</p>
+      <p>My technical background was central to that experience. I designed and deployed network infrastructure,
+        migrated legacy file sharing, integrated property management with smart building services, and helped train the
+        staff who operate the systems. I continue to provide occasional technical support outside the internship periods.</p>
+      <p><a class="case-link" href="inmoadrada.html">Read the Inmoadrada case study →</a></p>
 
-      <h2>Academic Focus</h2>
-      <p>
-        Throughout my Bachelor’s degree in Telecommunication Technologies at Comillas
-        Pontifical University (GPA 8.33/10), I developed a solid foundation in computer networks,
-        signal processing and software engineering. I have been consistently drawn to understanding
-        how theoretical principles behave in real systems.
-      </p>
-      <p>
-        This interest culminated in my Final Year Thesis, where I designed and implemented
-        NEPTUNE, a protocol stack for IPv6 multihoming built and validated over Linux network
-        namespaces, using adaptive prefix translation and policy-driven traffic steering. The
-        thesis was graded 10/10.
-      </p>
+      <h2>Academic and independent work</h2>
+      <p>My final-year thesis, <a href="neptune.html">NEPTUNE</a> (graded 10/10), applied the same logic to connectivity
+        resilience for small businesses: a low-cost IPv6 multihoming framework built and validated in a Linux test
+        environment, with automated failover and weighted traffic distribution across providers.</p>
+      <p>Alongside my degree I have designed and operated independent projects in infrastructure, networking and energy
+        systems. These have strengthened my ability to compare architectures, manage trade-offs and learn from real
+        operating data rather than treating technical choices in isolation.</p>
 
-      <h2>Technical Interests</h2>
-      <p>
-        My work has strengthened my interest in network reliability, resilience and large-scale
-        architecture, as well as the role of open standards in ensuring interoperability and
-        long-term stability. I am particularly interested in how protocol design choices influence
-        real-world deployability and operational complexity.
-      </p>
-
-      <h2>Hands-On Experience</h2>
-      <p>
-        Beyond formal coursework, I have consistently pursued hands-on projects. These include the
-        deployment of wireless backhaul links, full local network installations with structured
-        cabling, and the continuous development of a personal home lab used to experiment
-        with virtualization, service deployment and system integration. The server side runs on
-        open source (Proxmox, ZFS, Nextcloud, Home Assistant), chosen for flexibility, to avoid
-        licence and vendor lock-in, and to learn the stack hands-on.
-      </p>
-
-      <h2>Outlook</h2>
-      <p>
-        In the long term, I aim to contribute to the development of resilient, efficient and
-        scalable communication networks. This goal is closely tied to my own experience
-        growing up in an under-connected environment, where the effects of poor infrastructure
-        are immediate and tangible.
-      </p>
-
+      <h2>Looking ahead</h2>
+      <p>I want to build a career where technical depth and business understanding reinforce each other, contributing
+        to solutions that address meaningful problems while developing the judgement, communication and delivery skills
+        needed to take projects forward. I am available for opportunities in Madrid from June 2027.</p>
     </section>
 
     <!-- ASIDE -->
     <aside>
       <div class="panel">
-        <h3>Core Interests</h3>
+        <h3>Areas of interest</h3>
         <ul class="tags vertical">
-          <li>Computer Networks</li>
-          <li>IPv6 &amp; Multihoming</li>
-          <li>Network Reliability</li>
-          <li>Protocol Design</li>
-          <li>Infrastructure Engineering</li>
-          <li>Open Standards</li>
+          <li>Solution design &amp; systems integration</li>
+          <li>Business analysis</li>
+          <li>Project delivery</li>
+          <li>Product &amp; technology</li>
+          <li>Network &amp; infrastructure architecture</li>
+          <li>Reliability &amp; maintainability</li>
         </ul>
       </div>
 
@@ -116,7 +95,8 @@
         <h3>Related</h3>
         <ul>
           <li><a href="cv.html">Curriculum Vitae</a></li>
-          <li><a href="index.html">Projects</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a></li>
         </ul>
       </div>
     </aside>
@@ -126,7 +106,7 @@
 
 <footer class="site-footer">
   <div class="container">
-    <p>© <span id="year"></span> Lucas Carrasco</p>
+    <p>© <span id="year"></span> Lucas Carrasco · <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a> · <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a></p>
   </div>
 </footer>
 
