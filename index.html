@@ -3,200 +3,161 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Lucas Carrasco – Engineering Portfolio</title>
+  <title>Lucas Carrasco – Technology, Business &amp; Engineering Portfolio</title>
   <link rel="icon" href="assets/img/favicon.png" type="image/png">
-  <meta name="description" content="Engineering portfolio by Lucas Carrasco: networks, distributed systems, and energy integration projects.">
+  <meta name="description" content="Lucas Carrasco: ICAI telecommunications engineer and UCL MSc student, combining solution design, business analysis and project delivery.">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/styles.css">
-  <meta property="og:title" content="Lucas Carrasco – Engineering Portfolio">
-  <meta property="og:description" content="Systems &amp; network ownership at a real business, plus independent engineering projects: networks, systems, energy.">
+  <meta property="og:title" content="Lucas Carrasco – Technology, Business &amp; Engineering">
+  <meta property="og:description" content="From business requirements to practical engineering solutions: real-world experience, technical case studies and results.">
   <meta property="og:type" content="website">
 
-  <meta property="og:url" content="https://lcs-26.github.io/Portfolio">
+  <meta property="og:url" content="https://lcs-26.github.io/Portfolio/">
   <meta property="og:image" content="https://lcs-26.github.io/Portfolio/assets/img/preview.png">
-  <meta property="og:image:width" content="1536">
-  <meta property="og:image:height" content="1024">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
 </head>
 <body>
 
 <header class="site-header">
   <div class="container nav">
-    <a class="logo" href="index.html">LC</a>
+    <a class="logo" href="index.html" aria-label="Lucas Carrasco, home">LC</a>
     <nav class="menu" id="menu">
-      <a href="index.html#experience">Projects</a>
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#projects">Projects</a>
       <a href="about.html">About</a>
       <a href="cv.html">CV</a>
+      <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a>
       <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a>
     </nav>
-    <button class="menu-toggle" aria-controls="menu" aria-expanded="false">☰</button>
+    <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">☰</button>
   </div>
 </header>
 
 <main>
-
-  <!-- HERO VISUAL FULL-WIDTH -->
-  <section class="hero-visual">
-    <div class="hero-visual-inner">
-      <img src="assets/img/homelab/dell.jpeg"
-           alt="Rack with servers, network gear and solar equipment">
-      <div class="hero-visual-overlay"></div>
-
-      <div class="hero-visual-content container">
-        <div class="hero-text">
-          <p class="eyebrow">Engineering beyond the theory.</p>
-          <h1>Hi, I’m <span class="accent">Lucas Carrasco</span></h1>
-            <p class="lead">
-              Telecommunications Engineer, graduated from <strong>ICAI (Comillas)</strong>, currently studying an MSc at
-              <strong>UCL</strong> (September 2026 – September 2027). Hands-on experience in
-              <strong>network engineering</strong>, <strong>infrastructure design</strong> and
-              <strong>energy systems integration</strong>.
-            </p>
-          <div class="actions">
-            <a class="btn" href="#experience">View projects</a>
-            <a class="btn ghost" href="assets/docs/Lucas-Carrasco-CV.pdf" target="_blank" rel="noopener">
-              Download CV
-            </a>
-          </div>
-
-          <div class="hero-meta">
-            <span>Infrastructure Engineering</span>
-            <span>Network Architecture</span>
-            <span>Energy Systems</span>
-          </div>
+  <section class="home-hero">
+    <div class="container home-hero-grid">
+      <div class="home-intro">
+        <h1>Hi, I’m <span class="accent">Lucas Carrasco.</span></h1>
+        <p class="home-tagline">Engineering at the intersection of technology and business.</p>
+        <p class="lead">
+          Telecommunications Engineer from <strong>ICAI (Comillas)</strong>, currently pursuing an MSc in
+          Telecommunications at <strong>UCL</strong>. I combine solution design, business analysis and
+          project delivery, from identifying opportunities to implementing and operating real-world solutions.
+        </p>
+        <p class="availability">Madrid, Spain · Available from June 2027</p>
+        <div class="actions">
+          <a class="btn" href="#experience">Explore my work</a>
+          <a class="btn ghost" href="assets/docs/Lucas-Carrasco-CV.pdf" download>Download CV</a>
+        </div>
+        <div class="hero-areas">
+          <span>Solution Design</span><span>Business &amp; Technology</span><span>Project Delivery</span>
         </div>
       </div>
+      <div class="hero-gallery" aria-label="Selected work">
+        <a class="hero-photo hero-photo-main" href="inmoadrada.html">
+          <img src="assets/img/network/Office.jpg" alt="The Inmoadrada real estate office" width="1360" height="1020">
+          <span>Inmoadrada · Business expansion</span>
+        </a>
+        <a class="hero-photo diagram-preview" href="neptune.html">
+          <img src="assets/img/neptune/neptune-v2.png" alt="NEPTUNE architecture diagram" width="1744" height="1394">
+          <span>NEPTUNE · Solution design</span>
+        </a>
+        <a class="hero-photo" href="homelab.html">
+          <img src="assets/img/homelab/dell.jpeg" alt="Server used for the two-site infrastructure platform" width="3780" height="1048">
+          <span>Infrastructure · Real deployment</span>
+        </a>
+      </div>
     </div>
   </section>
 
-<!-- ENGINEERING STATEMENT -->
-<section class="section statement-section">
-  <div class="container">
-    <h2>Engineering statement</h2>
-    <p>
-      I approach engineering as a systems discipline: understanding how network, compute and energy
-      layers interact rather than treating them as separate pieces. Most of my work has grown out of
-      real constraints — unreliable connectivity, limited infrastructure, or unstable power — and has
-      evolved into production-like deployments that must keep running outside the lab.
-    </p>
-    <p>
-      This portfolio brings together three main threads: network architectures (IPv6 multihoming,
-      point-to-point backhaul links), infrastructure platforms (virtualization, storage and backup
-      design with Proxmox and ZFS), and energy systems (a 17 kWp PV + storage system with backup
-      capabilities). I am particularly interested in reliability engineering and long-term
-      maintainability, where protocol design, hardware choices and operational practices all need
-      to align.
-    </p>
-  </div>
-</section>
+  <section class="section statement-section">
+    <div class="container statement-body">
+      <h2>How I approach problems</h2>
+      <p>My work starts with a practical need: understand the problem, compare alternatives, design a solution
+        and make it work in the real world. From business expansion and automation to resilient networks and infrastructure,
+        I focus on decisions that balance cost, reliability, complexity and usability.</p>
+      <p>This portfolio documents the reasoning behind those decisions, my contributions and the results.
+        Each case includes a concise overview and the technical detail behind it.</p>
+    </div>
+  </section>
 
-  <!-- PROFESSIONAL EXPERIENCE -->
-  <section id="experience" class="section">
+  <section id="experience" class="section home-section">
     <div class="container">
+      <h2>Professional experience</h2>
+      <p class="muted">Five summer placements at a family-run real estate SME, combining client-facing operations, business planning and technology implementation.</p>
+      <article class="project-card featured-card">
+        <img src="assets/img/network/Building.jpg" alt="Building developed into the short-term rental complex" loading="lazy">
+        <div class="project-content">
+          <p class="case-period">2022–2026 · Business &amp; Technology / Operations &amp; IT Intern</p>
+          <h3><a href="inmoadrada.html">Inmoadrada — Business Expansion &amp; Technology Transformation</a></h3>
+          <p>Supported the development of a short-term rental business from market study and investment assessment through technology deployment, automation and operational launch.</p>
+          <div class="card-metrics"><span><strong>6</strong> rental units</span><span><strong>42</strong> guest places</span><span><strong>Sep 2026</strong> launch</span></div>
+          <div class="project-tags"><span>Business analysis</span><span>Systems integration</span><span>Project delivery</span></div>
+          <a class="case-link" href="inmoadrada.html">View case study <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
 
-      <h2>Professional Experience</h2>
-      <p class="muted">
-        Five years as the sole person responsible for systems, network and integrations at a real business.
-      </p>
-
+  <section id="projects" class="section home-section">
+    <div class="container">
+      <h2>Selected projects</h2>
+      <p class="muted">Academic and independent engineering projects, with real constraints, design trade-offs and documented results.</p>
       <div class="projects-list">
         <article class="project-card">
-          <img src="assets/img/network/Office.jpg" alt="Inmoadrada office">
-
+          <img src="assets/img/neptune/neptune-v2.png" alt="NEPTUNE architecture diagram" class="diagram-thumb" loading="lazy">
           <div class="project-content">
-            <h3><a href="inmoadrada.html">Inmoadrada: Systems &amp; Network Ownership</a></h3>
-            <p>2022–2026 • Network build, systems migration, hospitality expansion, smart building integration</p>
-            <div class="project-tags">
-              <span>UniFi</span>
-              <span>Nextcloud</span>
-              <span>Home Assistant</span>
-            </div>
+            <p class="case-period">2025–26 · Final-year thesis</p>
+            <h3><a href="neptune.html">NEPTUNE — Affordable Multi-ISP Resilience for SMEs</a></h3>
+            <p>Designed and validated an IPv6 multihoming framework that balances and automatically redirects traffic across multiple ISPs without BGP or specialised hardware.</p>
+            <div class="card-metrics"><span><strong>10/10</strong> thesis grade</span><span><strong>3</strong> ISPs tested</span><span><strong>200</strong> flows</span></div>
+            <div class="project-tags"><span>Network architecture</span><span>Python</span><span>Linux</span></div>
+            <a class="case-link" href="neptune.html">View case study <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="project-card reverse">
+          <img src="assets/img/homelab/dell.jpeg" alt="Primary server for the two-site virtualisation platform" loading="lazy">
+          <div class="project-content">
+            <p class="case-period">2021–ongoing · Independent project</p>
+            <h3><a href="homelab.html">Two-site Infrastructure &amp; Backup Platform</a></h3>
+            <p>Designed and operate a virtualisation and backup environment with carefully separated services, tiered storage and nightly local and off-site backups.</p>
+            <div class="card-metrics"><span><strong>2</strong> sites</span><span><strong>384 GB</strong> primary RAM</span><span><strong>Nightly</strong> backups</span></div>
+            <div class="project-tags"><span>Proxmox</span><span>ZFS</span><span>Resilience</span></div>
+            <a class="case-link" href="homelab.html">View case study <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="project-card">
+          <img src="assets/img/solar/install.jpeg" alt="Residential photovoltaic inverter and charge controller" loading="lazy">
+          <div class="project-content">
+            <p class="case-period">2025–26 · Independent project</p>
+            <h3><a href="solar.html">Residential Solar &amp; Storage — Design and Optimisation</a></h3>
+            <p>Modelled demand and solar yield, designed a PV and storage system for reliability, and refined its battery capacity using real operating data.</p>
+            <div class="card-metrics"><span><strong>17 kWp</strong> solar</span><span><strong>43.2 kWh</strong> storage</span><span><strong>65.1%</strong> first-year coverage</span></div>
+            <div class="project-tags"><span>System design</span><span>Data-driven optimisation</span><span>Energy</span></div>
+            <a class="case-link" href="solar.html">View case study <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+        <article class="project-card reverse">
+          <img src="assets/img/ptp/Dashboard.png" alt="Wireless link performance dashboard" class="diagram-thumb" loading="lazy">
+          <div class="project-content">
+            <p class="case-period">2020–21 · Deployment; ongoing operation</p>
+            <h3><a href="ptp.html">Wireless Backhaul for Rural Broadband</a></h3>
+            <p>Replaced unreliable ADSL with fibre-backed wireless connectivity, first at home and then at two additional nearby properties.</p>
+            <div class="card-metrics"><span><strong>3</strong> links</span><span><strong>~400 Mbps</strong> throughput</span><span><strong>6–7 ms</strong> latency</span></div>
+            <div class="project-tags"><span>Network design</span><span>RF planning</span><span>Scalability</span></div>
+            <a class="case-link" href="ptp.html">View case study <span aria-hidden="true">→</span></a>
           </div>
         </article>
       </div>
     </div>
   </section>
-
-  <!-- PROJECTS -->
-  <section id="projects" class="section">
-    <div class="container">
-
-      <h2>Projects</h2>
-      <p class="muted">
-        Independent engineering projects with focus on networks, distributed systems, and energy integration.
-      </p>
-
-      <div class="projects-list">
-
-        <!-- NEPTUNE (imagen izquierda) -->
-        <article class="project-card">
-          <img src="assets/img/neptune/neptune-v2.png" alt="NEPTUNE Protocol Stack" class="diagram-thumb">
-
-          <div class="project-content">
-            <h3><a href="neptune.html">NEPTUNE IPv6 Multihoming Protocol Stack</a></h3>
-            <p>2025–26 • Final Year Thesis (10/10), implemented and validated</p>
-            <div class="project-tags">
-              <span>IPv6</span>
-              <span>Multihoming</span>
-              <span>Protocol</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- SOLAR (imagen derecha) -->
-        <article class="project-card reverse">
-          <img src="assets/img/solar/install.jpeg" alt="17 kWp Residential Solar With Battery & Backup">
-
-          <div class="project-content">
-            <h3><a href="solar.html">17 kWp Residential Solar With Battery &amp; Backup</a></h3>
-            <p>2025–26 • Energy systems, PV design, Victron ESS, Storage</p>
-            <div class="project-tags">
-              <span>PV design</span>
-              <span>Energy systems</span>
-              <span>Storage</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- HOMELAB (imagen izquierda) -->
-        <article class="project-card">
-          <img src="assets/img/homelab/dell.jpeg" alt="Homelab Infrastructure">
-
-          <div class="project-content">
-            <h3><a href="homelab.html">Homelab Infrastructure Platform</a></h3>
-            <p>2021–ongoing • Virtualization, ZFS, backups</p>
-            <div class="project-tags">
-              <span>Proxmox</span>
-              <span>ZFS</span>
-              <span>Backups</span>
-            </div>
-          </div>
-        </article>
-
-        <!-- P2P (imagen derecha) -->
-        <article class="project-card reverse">
-          <img src="assets/img/ptp/Dashboard.png" alt="Point-to-point links">
-
-          <div class="project-content">
-            <h3><a href="ptp.html">Point-to-point Wireless Backhaul</a></h3>
-            <p>2020–2021 • RF planning, routing, connectivity</p>
-            <div class="project-tags">
-              <span>airMAX</span>
-              <span>EdgeRouter</span>
-              <span>RF links</span>
-            </div>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
 </main>
 
 <footer class="site-footer">
   <div class="container">
-    <p>© <span id="year"></span> Lucas Carrasco • <a href="#experience">Projects</a></p>
+    <p>© <span id="year"></span> Lucas Carrasco · <a href="https://www.linkedin.com/in/lucascarrascodominguez/">LinkedIn</a> · <a href="mailto:carrascodominguezlucas@gmail.com">Contact</a></p>
   </div>
 </footer>
 
